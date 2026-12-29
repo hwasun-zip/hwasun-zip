@@ -13,7 +13,7 @@
 | [RetailRocket](https://github.com/hwasun-zip/RetailRocket) | 유저는 어디서 떠나고, 누가 돌아올까 | 이벤트 로그 275만 건을 SQL로 분석, 세그먼트 편향을 찾아 이탈률 차이를 32.7%p → 8.3%p로 정정 |
 | [얌얌](https://github.com/hwasun-zip/yamyam-project) | 날씨로 먹고 싶은 음식을 맞힐 수 있을까 | 예측 모델을 웹 서비스로 배포하고 사용자 의견과 클릭 기록으로 개선 |
 | [FestForecast](https://github.com/hwasun-zip/festforecast) | 날씨로 축제 방문객을 예측할 수 있을까 | 방문객 0명 기록 38건을 제외해 R² 0.58 → 0.79, 날씨 가설은 기각 |
-| [Who-Needs-the-Ad](https://github.com/hwasun-zip/Who-Needs-the-Ad) | 광고가 정말 필요한 유저는 누구인가 | 광고 무작위 실험 데이터 140만 건으로 S, T, X-Learner를 비교해 상위 10%가 증분 방문의 85.8% 차지 |
+| [Who-Needs-the-Ad](https://github.com/hwasun-zip/Who-Needs-the-Ad) | 광고가 정말 필요한 유저는 누구인가 | 광고 무작위 실험 데이터 140만 건으로 비교, 상위 10%에서 Uplift 모델이 방문 확률 순보다 증분 효과 1.5배 |
 
 <br>
 
