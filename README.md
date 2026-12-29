@@ -5,13 +5,13 @@
 
 <br>
 
-## 대표 프로젝트
-
 | 프로젝트 | 질문 | 핵심 결과 |
 |---|---|---|
-| [Who-Needs-the-Ad](https://github.com/hwasun-zip/Who-Needs-the-Ad) | 광고가 정말 필요한 유저는 누구인가 | 광고 무작위 실험 데이터로 S, T, X-Learner를 비교해 상위 10%가 증분 방문의 85.8% 차지 |
-| [Cookie_Cats](https://github.com/hwasun-zip/Cookie_Cats) | 이 A/B 테스트 결과를 믿어도 될까 | 배정 비율 이상(SRM)을 발견해 최악의 가정으로 민감도 분석, 리텐션 후속 실험 설계 |
-| [RetailRocket](https://github.com/hwasun-zip/RetailRocket) | 유저는 어디서 떠나고, 누구를 붙잡아야 할까 | 이벤트 로그 275만 건을 SQL로 세션화, 세그먼트 정의 편향을 찾아 결론 재검증 |
+| [글리치 헌터](https://github.com/hwasun-zip/glitch-hunter) | 게임이 너무 쉽다는 의견은 사실일까 | 플레이 로그를 설계해 수집하고 난이도를 조정, 보스 첫 도전 클리어율 93% → 36% |
+| [RetailRocket](https://github.com/hwasun-zip/RetailRocket) | 유저는 어디서 떠나고, 누가 돌아올까 | 이벤트 로그 275만 건을 SQL로 분석, 세그먼트 편향을 찾아 이탈률 차이를 32.7%p → 8.3%p로 정정 |
+| [얌얌](https://github.com/hwasun-zip/yamyam-project) | 날씨로 먹고 싶은 음식을 맞힐 수 있을까 | 예측 모델을 웹 서비스로 배포하고 사용자 의견과 클릭 기록으로 개선 |
+| [FestForecast](https://github.com/hwasun-zip/festforecast) | 날씨로 축제 방문객을 예측할 수 있을까 | 방문객 0명 기록 38건을 제외해 R² 0.58 → 0.79, 날씨 가설은 기각 |
+| [Who-Needs-the-Ad](https://github.com/hwasun-zip/Who-Needs-the-Ad) | 광고가 정말 필요한 유저는 누구인가 | 광고 실험 데이터 140만 건으로 비교, 상위 10%가 증분 방문의 85.8% 차지 |
 
 <br>
 
